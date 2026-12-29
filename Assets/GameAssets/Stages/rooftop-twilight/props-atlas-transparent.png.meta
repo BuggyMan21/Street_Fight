@@ -1,0 +1,1078 @@
+fileFormatVersion: 2
+guid: 3ec46a887b16aeb4da2be7c33bf3c963
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7182973929248949892
+    second: props-atlas-transparent_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vent-box-small
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1114
+        width: 135
+        height: 97
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f980e259591d1b7478df836bc6efe5c0
+      internalID: 1479068148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ac-unit-long
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1114
+        width: 175
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79ecc34ebc1d3f4a8bc0cce48129949
+      internalID: 1861984195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ac-unit-dual-fan
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1114
+        width: 174
+        height: 94
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bca13a235a4e2634d8885ade681249e6
+      internalID: -1259819169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ac-unit-round-fan
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1116
+        width: 126
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d78adee6bf460ed4898818e48eb58d5c
+      internalID: 113274963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ac-unit-pipes
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 1117
+        width: 175
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a53b22a7d05f2e1458a98f5899609960
+      internalID: 1140808359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water-tank-main
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 995
+        width: 175
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9362e72e2d2e5c4d9c016bc0b1e9b72
+      internalID: 1870108917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water-tank-side
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 995
+        width: 144
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b80c001818b921346b51467b516ab0ab
+      internalID: 1384505524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fan-turbine-1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 986
+        width: 110
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e0e72e3a6c431429aa87af804085cb
+      internalID: -1045271041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fan-turbine-2
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 986
+        width: 110
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91302e7c9593f474bbb7ffefe676ec65
+      internalID: -626904280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fan-turbine-3
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 986
+        width: 112
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74687382e2b0218498ceb3ab94fc86ea
+      internalID: 199015276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fan-turbine-4
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 986
+        width: 110
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12353ddd8a6b35c49b3f291aec6f650f
+      internalID: 1015612285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-wide
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 781
+        width: 227
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d70d3c6b43d523340b04f6dad1f38b01
+      internalID: -899897486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-narrow-1
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 782
+        width: 93
+        height: 175
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d836a63cf321894da9e0a8bce286921
+      internalID: -852860981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fence-narrow-2
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 782
+        width: 93
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c0f64e8c57e3274a8b751f6b9bde7bd
+      internalID: 657207233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: antenna-cluster
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 788
+        width: 114
+        height: 157
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fc62f2665a10454487fa0fd4d4e205b
+      internalID: 1553806775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipe-elbow
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 798
+        width: 56
+        height: 66
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e885a83f53dfd984493aa55db8b9adfd
+      internalID: -633021863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipe-run
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 799
+        width: 76
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 465a1b233b18ee645a26a0265a203787
+      internalID: 1763050535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cable-loop-1
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 747
+        width: 56
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9fcd3d838001c743854f28f8a89ec47
+      internalID: -34749167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cable-hanging
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 717
+        width: 124
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e39e795042750049a5c44ea2a710688
+      internalID: -1665763318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rooftop-door-lit
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 564
+        width: 143
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575d79e581aa9da47952c4388fef0625
+      internalID: 191203754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rooftop-door-panel
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 569
+        width: 92
+        height: 173
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc23264806f4ac747be59d8bc9d793f3
+      internalID: -1060840009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blank-sign-plaque
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 627
+        width: 130
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fe1b45ced07069409f27a5f2b60c1b1
+      internalID: 94617913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: railing-short
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 618
+        width: 96
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a0612f8fba587546bf6c123f1312d02
+      internalID: 1962618676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: railing-wide
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 618
+        width: 173
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52046b45859ae8c41a604111b85bac05
+      internalID: -1644799605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: railing-long
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 618
+        width: 229
+        height: 93
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5e90cded6d6c3546a2ae2acd0ba4f76
+      internalID: 1640236201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brick-ledge-long
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 544
+        width: 188
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aed26552884bf88459a6d7cadd076f3f
+      internalID: -1418110174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skyline-chunk-left
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 412
+        width: 252
+        height: 129
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a71f77684fdfec046913eab828574904
+      internalID: 1820331758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skyline-chunk-center
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 408
+        width: 275
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a63bcad98e8632445b4e70dfa38fd9cd
+      internalID: 676183119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skyline-chunk-right
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 408
+        width: 205
+        height: 99
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 670a8e2862c02d244a58b7929977311c
+      internalID: 1951760080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crowd-railing-wide
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 286
+        width: 232
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 081be09956b2bd2438832cb1d7f9eaee
+      internalID: 1943109717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crowd-railing-mid-1
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 285
+        width: 153
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5edeac96e6f4b5048a3fe0a1d5adf296
+      internalID: 1735816510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crowd-railing-mid-2
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 285
+        width: 141
+        height: 83
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 511382dea55899c43af1894ef77c7e01
+      internalID: -792904820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beacon-red-1
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 193
+        width: 38
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5322a9a8b6d189940b684f3c8354b3b7
+      internalID: -1291009582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beacon-red-2
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 193
+        width: 38
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b16b93afe08a774ea865ec0ad2ea706
+      internalID: 1516817247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: beacon-red-3
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 193
+        width: 37
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c2995d10da52cb4db9142246aa4c8e2
+      internalID: -1564065061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamp-warm-1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 64
+        width: 40
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45fec300bd68c1f478e1a5ac939f5a35
+      internalID: -1772918375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lamp-warm-2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 64
+        width: 41
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58d72a5bc2b4a146a3ac4eadf35776b
+      internalID: 2147162204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: steam-puff-1
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 37
+        width: 74
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1335a60f0d23634992a7671d3046e53
+      internalID: -1403399098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: steam-puff-2
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 37
+        width: 76
+        height: 44
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e5ff7a31906ed04d845fb03826b96f1
+      internalID: -752151416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: steam-puff-3
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 37
+        width: 73
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4865c23a0c7f35045ac082886062f94c
+      internalID: 1399470251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: steam-puff-4
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 37
+        width: 68
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cedaafb8147bac4284c4eb21b5bdffc
+      internalID: -1636552297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7d64caee0508c4a4ea38a9a17df85477
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ac-unit-dual-fan: -1259819169
+      ac-unit-long: 1861984195
+      ac-unit-pipes: 1140808359
+      ac-unit-round-fan: 113274963
+      antenna-cluster: 1553806775
+      beacon-red-1: -1291009582
+      beacon-red-2: 1516817247
+      beacon-red-3: -1564065061
+      blank-sign-plaque: 94617913
+      brick-ledge-long: -1418110174
+      cable-hanging: -1665763318
+      cable-loop-1: -34749167
+      crowd-railing-mid-1: 1735816510
+      crowd-railing-mid-2: -792904820
+      crowd-railing-wide: 1943109717
+      fan-turbine-1: -1045271041
+      fan-turbine-2: -626904280
+      fan-turbine-3: 199015276
+      fan-turbine-4: 1015612285
+      fence-narrow-1: -852860981
+      fence-narrow-2: 657207233
+      fence-wide: -899897486
+      lamp-warm-1: -1772918375
+      lamp-warm-2: 2147162204
+      pipe-elbow: -633021863
+      pipe-run: 1763050535
+      railing-long: 1640236201
+      railing-short: 1962618676
+      railing-wide: -1644799605
+      rooftop-door-lit: 191203754
+      rooftop-door-panel: -1060840009
+      skyline-chunk-center: 676183119
+      skyline-chunk-left: 1820331758
+      skyline-chunk-right: 1951760080
+      steam-puff-1: -1403399098
+      steam-puff-2: -752151416
+      steam-puff-3: 1399470251
+      steam-puff-4: -1636552297
+      vent-box-small: 1479068148
+      water-tank-main: 1870108917
+      water-tank-side: 1384505524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
