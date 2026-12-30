@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -130,7 +130,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 43417fffa2dfed24da291b940dbdee42
+      spriteID: 8608407360c9585478101e2c3147d04a
       internalID: 1940594944
       vertices: []
       indices: 
@@ -152,7 +152,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ecfcd29c207f8b54ba3c79d36248481d
+      spriteID: b1526e31747ab854dae637020cabeb23
       internalID: -1611983134
       vertices: []
       indices: 
@@ -174,7 +174,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c1a84711710c3b6469d2e6fdf68b1f32
+      spriteID: 6427e572acb89a14fbf9e86a15daa7de
       internalID: -1452700548
       vertices: []
       indices: 
@@ -196,8 +196,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 14e7951996ebc51479475869b9a08a2b
+      spriteID: 80a67d7ab00444e41b7f331b001ae353
       internalID: 3928113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_idle_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0701755fd5fc8e241acfb2c9384785e7
+      internalID: -845673589
       vertices: []
       indices: 
       edges: []
@@ -220,6 +242,7 @@ TextureImporter:
       crane-monk_idle_01: -1611983134
       crane-monk_idle_02: -1452700548
       crane-monk_idle_03: 3928113
+      crane-monk_idle_04: -845673589
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

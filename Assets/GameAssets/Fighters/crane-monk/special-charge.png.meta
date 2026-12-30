@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -130,7 +130,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 45ae572c8f9ae7743a45dd75849b24f7
+      spriteID: 54f14d7e32b89b44a92bac1f5560de43
       internalID: 1761472018
       vertices: []
       indices: 
@@ -152,7 +152,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 09af6808c50a4914391422e5419261a3
+      spriteID: fa21df89ecd81b74d804cc874ae12acf
       internalID: -1354220265
       vertices: []
       indices: 
@@ -174,30 +174,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b01ae809e1bca9241828c0de6eda4b73
+      spriteID: 9be5d5cd783ab2343bc8fc6f1b31cf34
       internalID: -551941529
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: crane-monk_special-charge_03
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 0
-        width: 256
-        height: 256
-      alignment: 9
-      pivot: {x: 0.5, y: 0.00390625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d65d6065394128c4a917bc232b7de17a
-      internalID: -327553568
       vertices: []
       indices: 
       edges: []
@@ -219,7 +197,6 @@ TextureImporter:
       crane-monk_special-charge_00: 1761472018
       crane-monk_special-charge_01: -1354220265
       crane-monk_special-charge_02: -551941529
-      crane-monk_special-charge_03: -327553568
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

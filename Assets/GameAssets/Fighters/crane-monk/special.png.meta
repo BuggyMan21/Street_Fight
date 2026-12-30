@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -130,7 +130,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6e4976065f2739744ae405052829e677
+      spriteID: fd46f447056f39543b6d107a3062acbb
       internalID: -357097431
       vertices: []
       indices: 
@@ -152,7 +152,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5254b68e91e6fa2469a777368c218695
+      spriteID: 74071b8321d3ea14aa89c8a749963680
       internalID: -254735651
       vertices: []
       indices: 
@@ -174,7 +174,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 534f86566223e9843b0a5805a791cf69
+      spriteID: 438dd4156584e0548877fdb7947cd798
       internalID: 743699989
       vertices: []
       indices: 
@@ -196,7 +196,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 482c6baf849c1674e86688d9cf5e7755
+      spriteID: 504d6ce86db0a00438c3d85a5a343b8b
       internalID: -398166578
       vertices: []
       indices: 
@@ -218,7 +218,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ebab4f070248e444281367ed3846262f
+      spriteID: d3f2881ee0eb7dc418cfcc149a3e33b8
       internalID: 283702933
       vertices: []
       indices: 
@@ -240,7 +240,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c0069f7b8acdb054ebc1385984dfcc88
+      spriteID: 2de8d0dae9306df4fa50cc4e220bda79
       internalID: 37120652
       vertices: []
       indices: 
@@ -262,30 +262,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 160347fe43b54214cb4c1f2034809e2a
+      spriteID: 445c73d6f48995343b646980d99372d2
       internalID: -1025813833
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: crane-monk_special_07
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 0
-        width: 256
-        height: 256
-      alignment: 9
-      pivot: {x: 0.5, y: 0.00390625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6e8cda5b51b96ad45bd9ff07cac10b90
-      internalID: -1256577413
       vertices: []
       indices: 
       edges: []
@@ -311,7 +289,6 @@ TextureImporter:
       crane-monk_special_04: 283702933
       crane-monk_special_05: 37120652
       crane-monk_special_06: -1025813833
-      crane-monk_special_07: -1256577413
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

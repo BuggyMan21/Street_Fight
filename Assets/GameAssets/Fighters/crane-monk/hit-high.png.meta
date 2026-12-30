@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -130,7 +130,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a43e3e647099c6d43aab50b1977b3f45
+      spriteID: a471025d204ebb34f80a22bbfe3028ee
       internalID: -1178590534
       vertices: []
       indices: 
@@ -152,8 +152,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 92f71963e38a2494d859d5c84857c1a4
+      spriteID: 8a470755295389947a8aaa927c13602c
       internalID: -2143932282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_hit-high_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2ce6da31ec1a34eb111b42aa715658
+      internalID: -1945761578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_hit-high_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41c1196df11c1094986870ed44a4d5ea
+      internalID: 299156506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_hit-high_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe7ec6ba5bebb0b449d0d96fd27bd178
+      internalID: 484699439
       vertices: []
       indices: 
       edges: []
@@ -174,6 +240,9 @@ TextureImporter:
     nameFileIdTable:
       crane-monk_hit-high_00: -1178590534
       crane-monk_hit-high_01: -2143932282
+      crane-monk_hit-high_02: -1945761578
+      crane-monk_hit-high_03: 299156506
+      crane-monk_hit-high_04: 484699439
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

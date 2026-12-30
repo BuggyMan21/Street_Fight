@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -119,6 +119,116 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce2ce76f0178e84698236848c90c5ad
+      internalID: 281850207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_jump_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b6f5862333ba9f45baf1b128fe96f33
+      internalID: 1290238815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_jump_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05546d3b3ca321749af2f3afcf826fc7
+      internalID: 1517235895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_jump_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a68bb1d78c0a3e743827d572e3d9ef33
+      internalID: -1087217763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_jump_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 644e2849def8a4d448b646dc5b8915cc
+      internalID: 826070802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_jump_05
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 0
         width: 256
         height: 256
@@ -130,14 +240,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2885cd90edeada44abd19c3cf23115f4
-      internalID: 281850207
+      spriteID: ba1bf64b0172a674d9939281517f941d
+      internalID: -565091005
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crane-monk_jump_01
+      name: crane-monk_jump_06
       rect:
         serializedVersion: 2
         x: 256
@@ -152,14 +262,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 91b50449e7dc6f447b11374fab1a12bc
-      internalID: 1290238815
+      spriteID: c8051f62589623843ad07f6802bd6ea8
+      internalID: -2010800242
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crane-monk_jump_02
+      name: crane-monk_jump_07
       rect:
         serializedVersion: 2
         x: 512
@@ -174,30 +284,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d5520f2c494a1624eb6812ceba7a1fc9
-      internalID: 1517235895
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: crane-monk_jump_03
-      rect:
-        serializedVersion: 2
-        x: 768
-        y: 0
-        width: 256
-        height: 256
-      alignment: 9
-      pivot: {x: 0.5, y: 0.00390625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 78b53d362b1a6fa4fb82e3dd8c3a4c27
-      internalID: -1087217763
+      spriteID: 638f8fe3d7431404bbbe1c1807d90cd4
+      internalID: -388388260
       vertices: []
       indices: 
       edges: []
@@ -220,6 +308,10 @@ TextureImporter:
       crane-monk_jump_01: 1290238815
       crane-monk_jump_02: 1517235895
       crane-monk_jump_03: -1087217763
+      crane-monk_jump_04: 826070802
+      crane-monk_jump_05: -565091005
+      crane-monk_jump_06: -2010800242
+      crane-monk_jump_07: -388388260
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

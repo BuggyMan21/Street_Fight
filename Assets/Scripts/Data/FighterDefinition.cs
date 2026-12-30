@@ -285,6 +285,27 @@ namespace VibeFighter
                 (new[] { 6 }, R(0, 128, 150, 92)),
                 (new[] { 8 }, R(0, 128, 150, 92)));
 
+            var ryu = BuildClassicFighter("crane-monk", "Ryu", "Shotokan Karate", "Hadouken",
+                    new FighterStats { walkSpeed = 240f, airDrift = 195f, jumpVelocity = 990f, gravity = 2300f, scale = 1.38f },
+                    new FighterCombat { maxHealth = 105f, highDamage = 8f, highKnockback = 195f, highHitstunMs = 280f, lowDamage = 13f, lowKnockback = 350f, lowHitstunMs = 450f, specialDamage = 9f, specialKnockback = 220f, specialHitstunMs = 280f },
+                    5, 5, 5, 3, 8, 6, 3, 5, 5, 7, 3, 7, 7, "heavy-kick", R(6, 74, 112, 68), R(4, 80, 148, 82));
+            ryu.actions["light"].attackSpans[0] = new AttackSpanSpec { frames = new[] { 2, 3 }, bounds = R(6, 78, 96, 46) };
+            ryu.actions["heavy"].attackSpans[0] = new AttackSpanSpec { frames = new[] { 3, 4, 5 }, bounds = R(6, 74, 112, 68) };
+            ryu.actions["special"].attackSpans.Clear();
+            ryu.actions["special"].attackSpans.Add(new AttackSpanSpec { frames = new[] { 4, 5, 6 }, bounds = R(4, 80, 148, 82) });
+            ryu.actions["idle"].defaultVisual = R(69, 41, 118, 187);
+
+            var chunLi = BuildClassicFighter("crimson-striker", "Chun-Li", "Kung Fu Master", "Spinning Kick",
+                    new FighterStats { walkSpeed = 265f, airDrift = 220f, jumpVelocity = 1040f, gravity = 2300f, scale = 1.38f },
+                    new FighterCombat { maxHealth = 98f, highDamage = 8f, highKnockback = 195f, highHitstunMs = 280f, lowDamage = 12f, lowKnockback = 330f, lowHitstunMs = 440f, specialDamage = 7f, specialKnockback = 180f, specialHitstunMs = 250f },
+                    5, 5, 5, 3, 7, 5, 3, 5, 5, 7, 3, 8, 7, "heavy-kick", R(6, 68, 108, 76), R(4, 72, 134, 96));
+            chunLi.actions["light"].attackSpans[0] = new AttackSpanSpec { frames = new[] { 2, 3 }, bounds = R(8, 82, 92, 46) };
+            chunLi.actions["heavy"].attackSpans[0] = new AttackSpanSpec { frames = new[] { 2, 3, 4 }, bounds = R(6, 68, 108, 76) };
+            chunLi.actions["special"].attackSpans.Clear();
+            chunLi.actions["special"].attackSpans.Add(new AttackSpanSpec { frames = new[] { 2, 3 }, bounds = R(4, 72, 134, 96) });
+            chunLi.actions["special"].attackSpans.Add(new AttackSpanSpec { frames = new[] { 4, 5, 6 }, bounds = R(4, 72, 134, 96) });
+            chunLi.actions["idle"].defaultVisual = R(78, 45, 100, 183);
+
             return new List<FighterSpec>
             {
                 red, jitsu, green,
@@ -300,14 +321,8 @@ namespace VibeFighter
                     new FighterStats { walkSpeed = 265f, airDrift = 225f, jumpVelocity = 1050f, gravity = 2300f, scale = 1.4f },
                     new FighterCombat { maxHealth = 95f, highDamage = 7f, highKnockback = 170f, highHitstunMs = 270f, lowDamage = 11f, lowKnockback = 310f, lowHitstunMs = 420f, specialDamage = 6f, specialKnockback = 160f, specialHitstunMs = 240f },
                     4, 6, 6, 2, 5, 2, 2, 3, 5, 5, 3, 8, 4, "heavy-kick", R(12, 80, 96, 56), R(4, 72, 140, 74)),
-                BuildClassicFighter("crane-monk", "Ryu", "Shotokan Karate", "Hadouken",
-                    new FighterStats { walkSpeed = 240f, airDrift = 195f, jumpVelocity = 990f, gravity = 2300f, scale = 1.48f },
-                    new FighterCombat { maxHealth = 105f, highDamage = 8f, highKnockback = 195f, highHitstunMs = 280f, lowDamage = 13f, lowKnockback = 350f, lowHitstunMs = 450f, specialDamage = 8f, specialKnockback = 210f, specialHitstunMs = 270f },
-                    4, 5, 5, 2, 4, 2, 2, 2, 5, 5, 4, 8, 3, "heavy-kick", R(12, 64, 98, 58), R(0, 52, 158, 96)),
-                BuildClassicFighter("crimson-striker", "Chun-Li", "Lightning Kick Master", "Lightning Legs",
-                    new FighterStats { walkSpeed = 265f, airDrift = 220f, jumpVelocity = 1040f, gravity = 2300f, scale = 1.48f },
-                    new FighterCombat { maxHealth = 98f, highDamage = 8f, highKnockback = 195f, highHitstunMs = 280f, lowDamage = 12f, lowKnockback = 330f, lowHitstunMs = 440f, specialDamage = 7f, specialKnockback = 175f, specialHitstunMs = 250f },
-                    8, 6, 6, 2, 4, 2, 2, 3, 5, 5, 3, 8, 4, "heavy-kick", R(14, 52, 96, 70), R(8, 44, 130, 128))
+                ryu,
+                chunLi
             };
         }
 

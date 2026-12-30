@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -119,7 +119,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 256
+        y: 0
         width: 256
         height: 256
       alignment: 9
@@ -130,7 +130,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 94e3a23649afa7846922bc3011d36d23
+      spriteID: 3815e4363d7ff29458f7b510d0be817b
       internalID: 1265444861
       vertices: []
       indices: 
@@ -141,7 +141,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 256
-        y: 256
+        y: 0
         width: 256
         height: 256
       alignment: 9
@@ -152,7 +152,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 54adfe39e27c1fc49887c19aa6f61eaa
+      spriteID: ad48cb5649375fd429ba8ca36486bd6e
       internalID: 617761020
       vertices: []
       indices: 
@@ -163,7 +163,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 512
-        y: 256
+        y: 0
         width: 256
         height: 256
       alignment: 9
@@ -174,7 +174,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0837c2dfa7f62db40a41a4208e7af631
+      spriteID: 5cf65ec451f082445b20e2b363acd7d0
       internalID: -1487392718
       vertices: []
       indices: 
@@ -185,7 +185,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 768
-        y: 256
+        y: 0
         width: 256
         height: 256
       alignment: 9
@@ -196,7 +196,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7597ad361f8b77a4dbfb042ebca0672f
+      spriteID: 5262df017df78bf4a9bd99ce01ed602f
       internalID: 1970390653
       vertices: []
       indices: 
@@ -207,7 +207,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1024
-        y: 256
+        y: 0
         width: 256
         height: 256
       alignment: 9
@@ -218,74 +218,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bd5bd26e429415b4984d83a8bf6ae371
+      spriteID: 91e2de746ccdbe844872aa9a859ecac7
       internalID: 236300136
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: crimson-striker_idle_05
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 256
-        height: 256
-      alignment: 9
-      pivot: {x: 0.5, y: 0.00390625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 8ea6c10883e236d41b5e95b052fde18b
-      internalID: 763816758
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: crimson-striker_idle_06
-      rect:
-        serializedVersion: 2
-        x: 256
-        y: 0
-        width: 256
-        height: 256
-      alignment: 9
-      pivot: {x: 0.5, y: 0.00390625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d7c8bff2752f2254f8f637f939c97d25
-      internalID: -1825130646
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: crimson-striker_idle_07
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 0
-        width: 256
-        height: 256
-      alignment: 9
-      pivot: {x: 0.5, y: 0.00390625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 94fc8c9e9d19fbb4e80724f1cffcd0a5
-      internalID: -1721578314
       vertices: []
       indices: 
       edges: []
@@ -309,9 +243,6 @@ TextureImporter:
       crimson-striker_idle_02: -1487392718
       crimson-striker_idle_03: 1970390653
       crimson-striker_idle_04: 236300136
-      crimson-striker_idle_05: 763816758
-      crimson-striker_idle_06: -1825130646
-      crimson-striker_idle_07: -1721578314
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -271,19 +271,19 @@ public static class SetupAssets
             },
             ["crane-monk"] = new[]
             {
-                ("idle.png", "idle", 4), ("walk-forward.png", "walk-forward", 5), ("walk-backward.png", "walk-backward", 5),
-                ("crouch.png", "crouch", 2), ("jump.png", "jump", 4), ("block-high.png", "block-high", 2),
-                ("block-low.png", "block-low", 2), ("hit-high.png", "hit-high", 2), ("light-punch.png", "light-punch", 5),
-                ("heavy-kick.png", "heavy-kick", 5), ("special-charge.png", "special-charge", 4), ("special.png", "special", 8),
-                ("knockdown.png", "knockdown", 3)
+                ("idle.png", "idle", 5), ("walk-forward.png", "walk-forward", 5), ("walk-backward.png", "walk-backward", 5),
+                ("crouch.png", "crouch", 3), ("jump.png", "jump", 8), ("block-high.png", "block-high", 6),
+                ("block-low.png", "block-low", 3), ("hit-high.png", "hit-high", 5), ("light-punch.png", "light-punch", 5),
+                ("heavy-kick.png", "heavy-kick", 7), ("special-charge.png", "special-charge", 3), ("special.png", "special", 7),
+                ("knockdown.png", "knockdown", 7)
             },
             ["crimson-striker"] = new[]
             {
-                ("idle.png", "idle", 8), ("walk-forward.png", "walk-forward", 6), ("walk-backward.png", "walk-backward", 6),
-                ("crouch.png", "crouch", 2), ("jump.png", "jump", 4), ("block-high.png", "block-high", 2),
-                ("block-low.png", "block-low", 2), ("hit-high.png", "hit-high", 3), ("light-punch.png", "light-punch", 5),
-                ("heavy-kick.png", "heavy-kick", 5), ("special-charge.png", "special-charge", 3), ("special.png", "special", 8),
-                ("knockdown.png", "knockdown", 4)
+                ("idle.png", "idle", 5), ("walk-forward.png", "walk-forward", 5), ("walk-backward.png", "walk-backward", 5),
+                ("crouch.png", "crouch", 3), ("jump.png", "jump", 7), ("block-high.png", "block-high", 5),
+                ("block-low.png", "block-low", 3), ("hit-high.png", "hit-high", 5), ("light-punch.png", "light-punch", 5),
+                ("heavy-kick.png", "heavy-kick", 7), ("special-charge.png", "special-charge", 3), ("special.png", "special", 8),
+                ("knockdown.png", "knockdown", 7)
             }
         };
 
@@ -306,13 +306,10 @@ public static class SetupAssets
         foreach (var kv in classicFighters)
         {
             string fighterId = kv.Key;
-            var filter = (fighterId == "crane-monk" || fighterId == "crimson-striker")
-                ? FilterMode.Point
-                : FilterMode.Bilinear;
             foreach (var item in kv.Value)
             {
                 string path = $"Assets/GameAssets/Fighters/{fighterId}/{item.file}";
-                if (SliceGridSheet(path, $"{fighterId}_{item.action}", 256, 256, item.frames, new Vector2(0.5f, 1f / 256f), filter))
+                if (SliceGridSheet(path, $"{fighterId}_{item.action}", 256, 256, item.frames, new Vector2(0.5f, 1f / 256f), FilterMode.Bilinear))
                 {
                     count++;
                 }

@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -119,6 +119,116 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51b27bbfa7527a4481986b346313071
+      internalID: -1007367288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_knockdown_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7336a8656fb17f444994b25f4984cfa1
+      internalID: -1088779559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_knockdown_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b18405424e5e58f4fb81805c7bd07dce
+      internalID: -1794580615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_knockdown_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f4fa8458855f9740bc824d61734ac22
+      internalID: 1377651463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_knockdown_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d0d9b629f9d6984b8014721ddc0ba3b
+      internalID: 2069761914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crane-monk_knockdown_05
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 0
         width: 256
         height: 256
@@ -130,14 +240,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 414d71a3ab39cda4ab5e817d76862941
-      internalID: -1007367288
+      spriteID: ad11dcf9cbdd34e47af98f567d736314
+      internalID: 606232810
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: crane-monk_knockdown_01
+      name: crane-monk_knockdown_06
       rect:
         serializedVersion: 2
         x: 256
@@ -152,30 +262,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 059fa9f98a217644b99d2844c14ed8d9
-      internalID: -1088779559
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: crane-monk_knockdown_02
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 0
-        width: 256
-        height: 256
-      alignment: 9
-      pivot: {x: 0.5, y: 0.00390625}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d20b72405c147ea4c9f09025d7f237e0
-      internalID: -1794580615
+      spriteID: d2f111ca1c68a384690e00ff07b7ea5f
+      internalID: -1762465642
       vertices: []
       indices: 
       edges: []
@@ -197,6 +285,10 @@ TextureImporter:
       crane-monk_knockdown_00: -1007367288
       crane-monk_knockdown_01: -1088779559
       crane-monk_knockdown_02: -1794580615
+      crane-monk_knockdown_03: 1377651463
+      crane-monk_knockdown_04: 2069761914
+      crane-monk_knockdown_05: 606232810
+      crane-monk_knockdown_06: -1762465642
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

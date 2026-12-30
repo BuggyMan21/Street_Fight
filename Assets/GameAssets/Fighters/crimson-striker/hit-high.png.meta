@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -130,7 +130,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 52266ce016411cb41b90f3f7384e6919
+      spriteID: 5ebed03aa2b3915489cbf45ce8f44452
       internalID: 1218813834
       vertices: []
       indices: 
@@ -152,7 +152,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2b6372031db68704c97459dfee174e3a
+      spriteID: b4120033a21dd8d41b59ba45dddc9c8e
       internalID: -737661255
       vertices: []
       indices: 
@@ -174,8 +174,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: eae145acbdd772546a31c911a65b86be
+      spriteID: b26bf434446cebb41afd7478ce3e045e
       internalID: -1227069381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crimson-striker_hit-high_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 109ec86502dbbe04a95d83c16aad3449
+      internalID: -1060255855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crimson-striker_hit-high_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5e0c804f0bf489428a627d700e94184
+      internalID: 921235969
       vertices: []
       indices: 
       edges: []
@@ -197,6 +241,8 @@ TextureImporter:
       crimson-striker_hit-high_00: 1218813834
       crimson-striker_hit-high_01: -737661255
       crimson-striker_hit-high_02: -1227069381
+      crimson-striker_hit-high_03: -1060255855
+      crimson-striker_hit-high_04: 921235969
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

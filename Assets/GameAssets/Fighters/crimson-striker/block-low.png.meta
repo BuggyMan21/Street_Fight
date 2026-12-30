@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -130,7 +130,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 73fb0743f20bc4643909e0919b7c82b1
+      spriteID: 93467ee0c369d0d489a8c61bebbe5685
       internalID: -1343822339
       vertices: []
       indices: 
@@ -152,8 +152,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9c990bc2ecc4eb741a27300200893fed
+      spriteID: 0521f3e4c3a92ca4284fecaee323be45
       internalID: 1772651989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crimson-striker_block-low_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.00390625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c752148d3a27fa40b71fe5dacaa709f
+      internalID: 277800095
       vertices: []
       indices: 
       edges: []
@@ -174,6 +196,7 @@ TextureImporter:
     nameFileIdTable:
       crimson-striker_block-low_00: -1343822339
       crimson-striker_block-low_01: 1772651989
+      crimson-striker_block-low_02: 277800095
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
